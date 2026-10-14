@@ -1,11 +1,11 @@
 {
-    "name": "my_portfolio",
-    "short_name": "my_portfolio",
+    "name": "Arjun | Flutter Developer Portfolio",
+    "short_name": "Arjun Portfolio",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0a0e17",
+    "theme_color": "#00f0ff",
+    "description": "Portfolio of Arjun - Flutter & Mobile Application Developer.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
